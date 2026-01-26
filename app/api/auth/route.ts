@@ -4,7 +4,7 @@ export async function POST(request: NextRequest) {
   const { action, email, password, newPassword } = await request.json()
 
   try {
-    const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
+    const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL;
 
     if (action === "register") {
       const response = await fetch(`${backendUrl}/api/auth/register`, {

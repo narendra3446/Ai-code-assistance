@@ -47,7 +47,7 @@ export default function AdminDashboard() {
 
   const loadAdminData = async (adminEmail: string) => {
     try {
-      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
+      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://ai-code-assistance-u8fl.onrender.com"
 
       const [statsRes, usersRes, analysesRes] = await Promise.all([
         fetch(`${backendUrl}/api/admin/stats?email=${adminEmail}`),

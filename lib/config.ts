@@ -1,0 +1,2 @@
+// lib/config.ts
+export const BACKEND_URL = "https://ai-code-assistance-u8fl.onrender.com";
