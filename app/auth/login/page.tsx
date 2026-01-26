@@ -22,7 +22,7 @@ export default function LoginPage() {
     setIsLoading(true)
 
     try {
-      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "https://ai-code-assistance-u8fl.onrender.com"
+      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
 
       const response = await fetch(`${backendUrl}/api/login`, {
         method: "POST",
