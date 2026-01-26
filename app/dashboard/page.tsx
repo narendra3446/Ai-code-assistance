@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { useEffect, useState } from "react"
 import { useRouter } from "next/navigation"
@@ -43,7 +43,7 @@ export default function Dashboard() {
 
   const fetchAnalyses = async (email: string) => {
     try {
-      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
+      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
       const response = await fetch(`${backendUrl}/api/user-analyses?email=${email}`)
       if (response.ok) {
         const data = await response.json()
@@ -65,7 +65,7 @@ export default function Dashboard() {
     setError("")
 
     try {
-      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
+      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
 
       const response = await fetch(`${backendUrl}/api/analyze-code`, {
         method: "POST",
@@ -285,3 +285,4 @@ export default function Dashboard() {
     </div>
   )
 }
+

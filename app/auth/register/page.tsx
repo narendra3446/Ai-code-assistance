@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import type React from "react"
 
@@ -35,7 +35,7 @@ export default function RegisterPage() {
         return
       }
 
-      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
+      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
 
       const response = await fetch(`${backendUrl}/api/register`, {
         method: "POST",
@@ -53,7 +53,7 @@ export default function RegisterPage() {
       localStorage.setItem("user", JSON.stringify(data.user))
       router.push("/dashboard")
     } catch (err) {
-      setError("Connection error. Make sure the backend is running on port 5000")
+      setError("Connection error. Make sure the backend is running on the backend server")
     } finally {
       setIsLoading(false)
     }
@@ -179,3 +179,4 @@ export default function RegisterPage() {
     </main>
   )
 }
+

@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import { useEffect, useState } from "react"
 import { useRouter } from "next/navigation"
@@ -47,7 +47,7 @@ export default function AdminDashboard() {
 
   const loadAdminData = async (adminEmail: string) => {
     try {
-      const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "https:localhost:5000"
+      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
 
       const [statsRes, usersRes, analysesRes] = await Promise.all([
         fetch(`${backendUrl}/api/admin/stats?email=${adminEmail}`),
@@ -406,3 +406,4 @@ export default function AdminDashboard() {
     </div>
   )
 }
+

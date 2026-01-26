@@ -1,4 +1,4 @@
-import type { NextRequest } from "next/server"
+﻿import type { NextRequest } from "next/server"
 
 export async function POST(request: NextRequest) {
   try {
@@ -9,7 +9,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Call Python backend
-    const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:5000"
+    const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
     const token = request.headers.get("Authorization") || ""
 
     const response = await fetch(`${backendUrl}/api/analyze`, {
@@ -32,3 +32,4 @@ export async function POST(request: NextRequest) {
     return Response.json({ error: "Failed to analyze code" }, { status: 500 })
   }
 }
+
