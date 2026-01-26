@@ -22,7 +22,7 @@ export default function LoginPage() {
     setIsLoading(true)
 
     try {
-      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
+      const backendUrl = "https://ai-code-assistance-qc7b.onrender.com"
 
       const response = await fetch(`${backendUrl}/api/login`, {
         method: "POST",
@@ -172,4 +172,5 @@ export default function LoginPage() {
     </main>
   )
 }
+
 

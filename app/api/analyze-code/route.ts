@@ -9,7 +9,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Call Python backend
-    const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
+    const backendUrl = "https://ai-code-assistance-qc7b.onrender.com"
     const token = request.headers.get("Authorization") || ""
 
     const response = await fetch(`${backendUrl}/api/analyze`, {
@@ -32,4 +32,5 @@ export async function POST(request: NextRequest) {
     return Response.json({ error: "Failed to analyze code" }, { status: 500 })
   }
 }
+
 

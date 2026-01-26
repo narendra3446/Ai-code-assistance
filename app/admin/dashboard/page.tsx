@@ -47,7 +47,7 @@ export default function AdminDashboard() {
 
   const loadAdminData = async (adminEmail: string) => {
     try {
-      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
+      const backendUrl = "https://ai-code-assistance-qc7b.onrender.com"
 
       const [statsRes, usersRes, analysesRes] = await Promise.all([
         fetch(`${backendUrl}/api/admin/stats?email=${adminEmail}`),
@@ -406,4 +406,5 @@ export default function AdminDashboard() {
     </div>
   )
 }
+
 

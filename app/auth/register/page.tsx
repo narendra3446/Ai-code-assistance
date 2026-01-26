@@ -35,7 +35,7 @@ export default function RegisterPage() {
         return
       }
 
-      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
+      const backendUrl = "https://ai-code-assistance-qc7b.onrender.com"
 
       const response = await fetch(`${backendUrl}/api/register`, {
         method: "POST",
@@ -179,4 +179,5 @@ export default function RegisterPage() {
     </main>
   )
 }
+
 

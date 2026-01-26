@@ -43,7 +43,7 @@ export default function Dashboard() {
 
   const fetchAnalyses = async (email: string) => {
     try {
-      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
+      const backendUrl = "https://ai-code-assistance-qc7b.onrender.com"
       const response = await fetch(`${backendUrl}/api/user-analyses?email=${email}`)
       if (response.ok) {
         const data = await response.json()
@@ -65,7 +65,7 @@ export default function Dashboard() {
     setError("")
 
     try {
-      const backendUrl = "https://ai-code-assistance-g4vh.onrender.com"
+      const backendUrl = "https://ai-code-assistance-qc7b.onrender.com"
 
       const response = await fetch(`${backendUrl}/api/analyze-code`, {
         method: "POST",
@@ -285,4 +285,5 @@ export default function Dashboard() {
     </div>
   )
 }
+
 
