@@ -469,6 +469,33 @@ def reset_password():
     
     return jsonify({'success': True, 'message': 'Password reset successfully'}), 200
 
+# ==================== ROOT ROUTE ====================
+@app.route('/', methods=['GET'])
+def home():
+    """Root endpoint - shows API is running"""
+    return {
+        'service': 'AI Code Assistance API',
+        'status': 'running',
+        'timestamp': datetime.now().isoformat(),
+        'endpoints': {
+            'auth': {
+                'login': 'POST /api/auth/login',
+                'register': 'POST /api/auth/register',
+                'reset_password': 'POST /api/auth/reset-password'
+            },
+            'code': {
+                'analyze': 'POST /api/analyze-code',
+                'user_analyses': 'GET /api/user-analyses'
+            },
+            'admin': {
+                'stats': 'GET /api/admin/stats',
+                'all_analyses': 'GET /api/admin/all-analyses',
+                'all_users': 'GET /api/admin/all-users'
+            },
+            'health': 'GET /health'
+        }
+    }
+
 
 @app.route('/health', methods=['GET'])
 def health():
