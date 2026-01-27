@@ -241,7 +241,7 @@ Return the corrected code immediately in a {language} code block without any exp
 
 
 # API Routes
-@app.route('/api/auth/login', methods=['POST'])
+@app.route('/api/login', methods=['POST'])
 def login():
     """Login endpoint with MongoDB"""
     if db is None:
@@ -265,7 +265,7 @@ def login():
     return jsonify({'success': False, 'error': 'Invalid credentials'}), 401
 
 
-@app.route('/api/auth/register', methods=['POST'])
+@app.route('/api/register', methods=['POST'])
 def register():
     """Register endpoint with MongoDB"""
     if db is None:

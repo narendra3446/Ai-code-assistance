@@ -19,6 +19,8 @@ interface Analysis {
   timestamp: string
   status: string
 }
+console.log("BACKEND URL:", process.env.NEXT_PUBLIC_BACKEND_URL);
+
 
 export default function Dashboard() {
   const router = useRouter()
@@ -33,7 +35,7 @@ export default function Dashboard() {
   useEffect(() => {
     const userData = localStorage.getItem("user")
     if (!userData) {
-      router.push("/auth/login")
+      router.push("/login")
       return
     }
     const parsedUser = JSON.parse(userData)
@@ -56,7 +58,7 @@ export default function Dashboard() {
 
   const handleLogout = () => {
     localStorage.removeItem("user")
-    router.push("/auth/login")
+    router.push("/login")
   }
 
   const handleAnalyze = async (code: string, language: string) => {
